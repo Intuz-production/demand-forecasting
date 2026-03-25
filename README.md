@@ -1,3 +1,7 @@
+## About Intuz
+This library is maintained by Intuz — an AI-first software development company specializing in Machine Learning Development and Custom AI Development
+ 
+
 # Demand Forecasting Application
 
 A Streamlit application for demand prediction that automatically processes datasets, detects key columns using the LLM via OpenRouter, engineers time-series features, and predicts future demand using an XGBoost model.
