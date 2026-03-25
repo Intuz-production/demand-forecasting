@@ -1,5 +1,5 @@
 ## About Intuz
-This library is maintained by [Intuz](https://www.intuz.com/)— an AI-first software development company specializing in [Machine Learning Development](https://www.intuz.com/machine-learning-development-services) and "[Custom AI Development](https://www.intuz.com/custom-ai-development)"
+This library is maintained by [Intuz](https://www.intuz.com/)— an AI-first software development company specializing in [Machine Learning Development](https://www.intuz.com/machine-learning-development-services) and [Custom AI Development](https://www.intuz.com/custom-ai-development).
  
 
 # Demand Forecasting Application
